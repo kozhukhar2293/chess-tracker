@@ -1,4 +1,4 @@
-# Chess Tracker Beta
+# Chess Tracker 1.0
 
 Консольное приложение для получения краткой статистики с сайтов **Chess.com** и **Lichess**.
 
