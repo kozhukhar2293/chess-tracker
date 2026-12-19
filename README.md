@@ -36,6 +36,15 @@ python main.py
 Ничьих: 18
 Количество игр: 386
 ```
+## Структура проекта:
+chess-tracker/
+├── chess_tracker.py   # логика: запросы к API и парсеры
+├── main.py            # точка входа (CLI)
+├── conftest.py        # настройка pytest
+├── tests/
+│   └── test_parser.py # тесты парсеров
+├── .gitignore
+└── README.md
 ## Автор
 https://github.com/kozhukhar2293
 
