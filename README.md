@@ -40,6 +40,12 @@ python main.py
 ```bash
 pytest
 ```
+## Архитектура
+
+- `chess_tracker.py` — только запросы к API и парсинг ответов. Не знает про CLI.
+- `main.py` — только ввод/вывод. Не знает про структуру JSON.
+- `parse_chesscom_stat` и `parse_lichess_stat` — чистые функции, покрыты тестами.
+- Ошибки сети и HTTP-статусы обрабатываются в `chess_get_stat` до парсинга.
 ## Структура проекта:
 ```text
 chess-tracker/
@@ -49,7 +55,8 @@ chess-tracker/
 ├── tests/
 │   └── test_parser.py # тесты парсеров
 ├── .gitignore
-└── README.md
+├── requirements.txt
+└── README.md 
 ```
 ## Автор
 https://github.com/kozhukhar2293
